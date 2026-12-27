@@ -70,6 +70,21 @@ async def identity_verification_node(
 
     customer_id = state.get("customer_id")
 
+    # A caller's successful verification never authorises access to another
+    # person's account. Block third-party requests before invoking account tools.
+    if state.get("third_party_access_requested"):
+        return {
+            "identity_verified": False,
+            "verification_token": "",
+            "identity_error": "The request concerns another person's account.",
+            "recommended_action": "third_party_access_refused",
+            "resolution_reason": (
+                "The caller requested information about another person's account. "
+                "Do not retrieve or disclose third-party account information."
+            ),
+            "errors": [],
+        }
+
     if not customer_id:
         return {
             "identity_verified": False,
@@ -266,6 +281,24 @@ def resolution_decision_node(state):
         item.get("document_id")
         for item in evidence
     }
+
+    # A disputed no-fault-found charge is a billing correction, not a new
+    # engineer-booking request. KB-003 and KB-010 require billing_ops review.
+    billing_dispute_terms = (
+        "dispute", "disputed", "charged", "charge", "no fault found",
+        "no-fault-found", "wrong charge", "incorrect charge",
+    )
+    is_billing_dispute = any(term in customer_message for term in billing_dispute_terms)
+    if is_billing_dispute and {"KB-003", "KB-010"}.issubset(policy_ids):
+        return {
+            "recommended_action": "billing_dispute",
+            "resolution_reason": (
+                "The customer disputes an engineer visit charge. KB-003 states "
+                "that Premium customers and visits with a line fault are not "
+                "liable for the no-fault-found charge; agents cannot reverse "
+                "charges and must raise a Billing Correction ticket with billing_ops."
+            ),
+        }
 
     mentions_dependency = any(
         term in customer_message
@@ -527,6 +560,12 @@ async def execute_appointment_action(state, company_tools):
         booking_consent = state.get("booking_consent", False)
         selected_slot_id = state.get("selected_slot_id")
 
+        # Explicit consent to "book the earliest" authorises selection of the
+        # first slot returned by the backend (which sorts by date and window).
+        # Without explicit consent, slots are only offered, never booked.
+        if booking_consent and not selected_slot_id:
+            selected_slot_id = slots[0].get("slot_id") if slots else None
+
         if not booking_consent or not selected_slot_id:
             return {
                 "offered_slots": slots,
@@ -685,6 +724,11 @@ async def execute_ticket_escalation_action(state, company_tools):
             "priority": None,
             "team": "priority_care",
             "create_ticket": False,
+        },
+        "billing_dispute": {
+            "priority": "P3",
+            "team": "billing_ops",
+            "create_ticket": True,
         },
     }
 

@@ -99,6 +99,7 @@ def create_resolution_graph(company_tools, policy_tools):
             "raise_p3_ticket_for_tier2",
             "priority_care_p1",
             "priority_care_human_review",
+            "billing_dispute",
         }:
             return "ticket_escalation"
 

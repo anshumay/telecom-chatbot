@@ -12,6 +12,7 @@ class ResolutionState(TypedDict, total=False):
     line_test_retry_exhausted: bool
     booking_consent: bool
     selected_slot_id: str
+    third_party_access_requested: bool
 
     # Identity verification
     identity_verified: bool

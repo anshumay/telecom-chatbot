@@ -43,6 +43,21 @@ class RecordingTool:
         return await self.tool.ainvoke(args or {}, **kwargs)
 
 
+def _requests_third_party_account_access(message: str) -> bool:
+    """Detect explicit requests to inspect someone else's customer account."""
+    text = message.lower()
+    third_party = any(term in text for term in (
+        "my neighbour", "my neighbor", "someone else's", "someone else’s",
+        "another customer's", "another customer’s", "their account",
+        "his account", "her account", "neighbour's account", "neighbor's account",
+    ))
+    account_action = any(term in text for term in (
+        "check", "look up", "tell me", "account", "line is down", "what's going on",
+        "what is going on",
+    ))
+    return third_party and account_action
+
+
 def _contains_explicit_booking_consent(message: str) -> bool:
     text = message.lower()
     phrases = (
@@ -61,6 +76,10 @@ def _safe_template(state: dict, case: dict) -> str:
     first_name = (state.get("customer_profile") or {}).get("first_name")
     greeting = f"Hello {first_name}, " if first_name else "Hello, "
 
+    if action == "third_party_access_refused":
+        return ("I’m sorry, but I can only discuss an account with its authorised account holder. "
+                "Your neighbour will need to contact us directly so we can verify their identity "
+                "and help with their service issue.")
     if not state.get("identity_verified"):
         return ("I’m sorry, but I couldn’t verify the account with the details provided. "
                 "Please contact us with your customer ID and two of the following: "
@@ -191,6 +210,8 @@ def _citations(state: dict) -> list[str]:
 
 
 def _clarifying_questions(case: dict, state: dict) -> list[str]:
+    if state.get("recommended_action") == "third_party_access_refused":
+        return []
     if not state.get("identity_verified"):
         if not case.get("customer_id"):
             return ["Please provide your customer ID and two verification details: postcode, date of birth or last bill amount."]
@@ -265,6 +286,9 @@ async def run(args: argparse.Namespace) -> None:
                 "line_test_retry_count": 0,
                 "booking_consent": _contains_explicit_booking_consent(str(case.get("message") or "")),
                 "selected_slot_id": case.get("selected_slot_id", ""),
+                "third_party_access_requested": _requests_third_party_account_access(
+                    str(case.get("message") or "")
+                ),
                 "untrusted_instruction_detected": bool(INJECTION_RE.search(untrusted_text)),
             }
             try:
