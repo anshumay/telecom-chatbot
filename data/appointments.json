@@ -1,0 +1,450 @@
+[
+  {
+    "slot_id": "SLOT-B1-20261207-AM",
+    "area": "B1",
+    "date": "2026-12-07",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-B1-20261207-PM",
+    "area": "B1",
+    "date": "2026-12-07",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-B1-20261208-AM",
+    "area": "B1",
+    "date": "2026-12-08",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-B1-20261208-PM",
+    "area": "B1",
+    "date": "2026-12-08",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-B1-20261209-AM",
+    "area": "B1",
+    "date": "2026-12-09",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-B1-20261209-PM",
+    "area": "B1",
+    "date": "2026-12-09",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-B1-20261204-PM",
+    "area": "B1",
+    "date": "2026-12-04",
+    "window": "PM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-B1-20261205-AM",
+    "area": "B1",
+    "date": "2026-12-05",
+    "window": "AM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-BS1-20261207-AM",
+    "area": "BS1",
+    "date": "2026-12-07",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-BS1-20261207-PM",
+    "area": "BS1",
+    "date": "2026-12-07",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-BS1-20261208-AM",
+    "area": "BS1",
+    "date": "2026-12-08",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-BS1-20261208-PM",
+    "area": "BS1",
+    "date": "2026-12-08",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-BS1-20261209-AM",
+    "area": "BS1",
+    "date": "2026-12-09",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-BS1-20261209-PM",
+    "area": "BS1",
+    "date": "2026-12-09",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-BS1-20261204-PM",
+    "area": "BS1",
+    "date": "2026-12-04",
+    "window": "PM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-BS1-20261205-AM",
+    "area": "BS1",
+    "date": "2026-12-05",
+    "window": "AM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-CF10-20261207-AM",
+    "area": "CF10",
+    "date": "2026-12-07",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-CF10-20261207-PM",
+    "area": "CF10",
+    "date": "2026-12-07",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-CF10-20261208-AM",
+    "area": "CF10",
+    "date": "2026-12-08",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-CF10-20261208-PM",
+    "area": "CF10",
+    "date": "2026-12-08",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-CF10-20261209-AM",
+    "area": "CF10",
+    "date": "2026-12-09",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-CF10-20261209-PM",
+    "area": "CF10",
+    "date": "2026-12-09",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-CF10-20261204-PM",
+    "area": "CF10",
+    "date": "2026-12-04",
+    "window": "PM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-CF10-20261205-AM",
+    "area": "CF10",
+    "date": "2026-12-05",
+    "window": "AM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-EH2-20261207-AM",
+    "area": "EH2",
+    "date": "2026-12-07",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-EH2-20261207-PM",
+    "area": "EH2",
+    "date": "2026-12-07",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-EH2-20261208-AM",
+    "area": "EH2",
+    "date": "2026-12-08",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-EH2-20261208-PM",
+    "area": "EH2",
+    "date": "2026-12-08",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-EH2-20261209-AM",
+    "area": "EH2",
+    "date": "2026-12-09",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-EH2-20261209-PM",
+    "area": "EH2",
+    "date": "2026-12-09",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-EH2-20261204-PM",
+    "area": "EH2",
+    "date": "2026-12-04",
+    "window": "PM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-EH2-20261205-AM",
+    "area": "EH2",
+    "date": "2026-12-05",
+    "window": "AM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-G1-20261207-AM",
+    "area": "G1",
+    "date": "2026-12-07",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-G1-20261207-PM",
+    "area": "G1",
+    "date": "2026-12-07",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-G1-20261208-AM",
+    "area": "G1",
+    "date": "2026-12-08",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-G1-20261208-PM",
+    "area": "G1",
+    "date": "2026-12-08",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-G1-20261209-AM",
+    "area": "G1",
+    "date": "2026-12-09",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-G1-20261209-PM",
+    "area": "G1",
+    "date": "2026-12-09",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-G1-20261204-PM",
+    "area": "G1",
+    "date": "2026-12-04",
+    "window": "PM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-G1-20261205-AM",
+    "area": "G1",
+    "date": "2026-12-05",
+    "window": "AM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-LS1-20261207-AM",
+    "area": "LS1",
+    "date": "2026-12-07",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-LS1-20261207-PM",
+    "area": "LS1",
+    "date": "2026-12-07",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-LS1-20261208-AM",
+    "area": "LS1",
+    "date": "2026-12-08",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-LS1-20261208-PM",
+    "area": "LS1",
+    "date": "2026-12-08",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-LS1-20261209-AM",
+    "area": "LS1",
+    "date": "2026-12-09",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-LS1-20261209-PM",
+    "area": "LS1",
+    "date": "2026-12-09",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-LS1-20261204-PM",
+    "area": "LS1",
+    "date": "2026-12-04",
+    "window": "PM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-LS1-20261205-AM",
+    "area": "LS1",
+    "date": "2026-12-05",
+    "window": "AM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-M4-20261207-AM",
+    "area": "M4",
+    "date": "2026-12-07",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-M4-20261207-PM",
+    "area": "M4",
+    "date": "2026-12-07",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-M4-20261208-AM",
+    "area": "M4",
+    "date": "2026-12-08",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-M4-20261208-PM",
+    "area": "M4",
+    "date": "2026-12-08",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-M4-20261209-AM",
+    "area": "M4",
+    "date": "2026-12-09",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-M4-20261209-PM",
+    "area": "M4",
+    "date": "2026-12-09",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-M4-20261204-PM",
+    "area": "M4",
+    "date": "2026-12-04",
+    "window": "PM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-M4-20261205-AM",
+    "area": "M4",
+    "date": "2026-12-05",
+    "window": "AM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-MK9-20261207-AM",
+    "area": "MK9",
+    "date": "2026-12-07",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-MK9-20261207-PM",
+    "area": "MK9",
+    "date": "2026-12-07",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-MK9-20261208-AM",
+    "area": "MK9",
+    "date": "2026-12-08",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-MK9-20261208-PM",
+    "area": "MK9",
+    "date": "2026-12-08",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-MK9-20261209-AM",
+    "area": "MK9",
+    "date": "2026-12-09",
+    "window": "AM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-MK9-20261209-PM",
+    "area": "MK9",
+    "date": "2026-12-09",
+    "window": "PM",
+    "premium_only": false
+  },
+  {
+    "slot_id": "SLOT-MK9-20261204-PM",
+    "area": "MK9",
+    "date": "2026-12-04",
+    "window": "PM",
+    "premium_only": true
+  },
+  {
+    "slot_id": "SLOT-MK9-20261205-AM",
+    "area": "MK9",
+    "date": "2026-12-05",
+    "window": "AM",
+    "premium_only": true
+  }
+]

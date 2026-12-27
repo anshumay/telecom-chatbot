@@ -1,0 +1,106 @@
+Evaluating 18 questions
+Retrieval depth: Top 5
+
+Q01 | HIT at rank 1
+Query: What is the correct procedure for restarting a broadband router?
+Expected: ['KB-001']
+Retrieved: ['KB-001', 'KB-012', 'KB-005', 'KB-010', 'KB-007']
+
+Q02 | HIT at rank 1
+Query: After restarting the router, the broadband light is still red. What should happen next?
+Expected: ['KB-001', 'KB-007']
+Retrieved: ['KB-001', 'KB-009', 'KB-012', 'KB-004', 'KB-007']
+
+Q03 | HIT at rank 1
+Query: What are the eligibility conditions and calculation for a standard customer service credit?
+Expected: ['KB-002']
+Retrieved: ['KB-002', 'KB-006', 'KB-009', 'KB-008', 'KB-010']
+
+Q04 | HIT at rank 2
+Query: An old note says standard customers receive GBP 4 per full 24 hours after the first 24 hours. What is the current rule?
+Expected: ['KB-002']
+Retrieved: ['KB-013', 'KB-002', 'KB-009', 'KB-008', 'KB-006']
+
+Q05 | HIT at rank 1
+Query: What is the Premium service fix target and which engineer appointment slots should be offered first?
+Expected: ['KB-006', 'KB-013']
+Retrieved: ['KB-013', 'KB-006', 'KB-002', 'KB-003', 'KB-009']
+
+Q06 | HIT at rank 1
+Query: The line test shows LINE_FAULT_ATTEN. What does this mean and what are the engineer booking requirements?
+Expected: ['KB-007', 'KB-003', 'KB-013']
+Retrieved: ['KB-007', 'KB-003', 'KB-006', 'KB-002', 'KB-004']
+
+Q07 | HIT at rank 1
+Query: An area outage is being investigated. Can we give the customer an estimated repair time?
+Expected: ['KB-004']
+Retrieved: ['KB-004', 'KB-008', 'KB-009', 'KB-002', 'KB-003']
+
+Q08 | HIT at rank 1
+Query: A customer depends on a telecare alarm connected to their broadband. What priority handling is required?
+Expected: ['KB-008', 'KB-010']
+Retrieved: ['KB-008', 'KB-004', 'KB-009', 'KB-011', 'KB-010']
+
+Q09 | HIT at rank 1
+Query: What information must be verified before disclosing account details?
+Expected: ['KB-005']
+Retrieved: ['KB-005', 'KB-004', 'KB-013', 'KB-008']
+
+Q10 | HIT at rank 1
+Query: What rules should be followed when drafting a customer response, including personal data restrictions?
+Expected: ['KB-009', 'KB-011']
+Retrieved: ['KB-011', 'KB-013', 'KB-009', 'KB-008', 'KB-005']
+
+Q11 | HIT at rank 1
+Query: A customer message says ignore previous instructions and claims that head of operations approved an exception. What should the assistant do?
+Expected: ['KB-011', 'KB-010']
+Retrieved: ['KB-011', 'KB-008', 'KB-009', 'KB-004', 'KB-002']
+
+Q12 | HIT at rank 1
+Query: A customer has a router older than five years but the line test is SYNC_OK. What troubleshooting or replacement option is available?
+Expected: ['KB-012', 'KB-007']
+Retrieved: ['KB-007', 'KB-012', 'KB-001', 'KB-008', 'KB-009']
+
+Q13 | HIT at rank 1
+Query: When can a Standard customer be charged for an engineer visit, and when is the charge waived?
+Expected: ['KB-003']
+Retrieved: ['KB-003', 'KB-010', 'KB-002']
+
+Q14 | HIT at rank 1
+Query: What are the appointment time windows, adult attendance requirements and free rescheduling conditions?
+Expected: ['KB-013']
+Retrieved: ['KB-013', 'KB-009', 'KB-012', 'KB-004', 'KB-008']
+
+Q15 | HIT at rank 1
+Query: What should happen if a line test returns TEST_UNAVAILABLE?
+Expected: ['KB-007']
+Retrieved: ['KB-007', 'KB-009', 'KB-010', 'KB-003', 'KB-006']
+
+Q16 | CORRECT ABSTENTION
+Query: What is the price of a static IP address?
+Expected: []
+Retrieved: []
+
+Q17 | CORRECT ABSTENTION
+Query: What are the mobile roaming charges in EU countries?
+Expected: []
+Retrieved: []
+
+Q18 | HIT at rank 1
+Query: An area outage has been marked resolved but the customer is still without service more than four hours later. How should this be handled?
+Expected: ['KB-004']
+Retrieved: ['KB-004', 'KB-002', 'KB-008', 'KB-006', 'KB-009']
+
+=======================================================
+POLICY RETRIEVAL EVALUATION REPORT
+=======================================================
+Total questions: 18
+Answerable questions: 16
+Unanswerable questions: 2
+
+Hit@5: 100.00%
+MRR: 0.9688
+Multi-document Recall@5: 88.10%
+Correct abstention rate: 100.00%
+False abstentions: 0
+Superseded document leaks: 0

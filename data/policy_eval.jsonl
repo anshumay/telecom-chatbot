@@ -1,0 +1,19 @@
+
+{"id":"Q01","query":"What is the correct procedure for restarting a broadband router?","expected_doc_ids":["KB-001"],"should_abstain":false}
+{"id":"Q02","query":"After restarting the router, the broadband light is still red. What should happen next?","expected_doc_ids":["KB-001","KB-007"],"should_abstain":false}
+{"id":"Q03","query":"What are the eligibility conditions and calculation for a standard customer service credit?","expected_doc_ids":["KB-002"],"should_abstain":false}
+{"id":"Q04","query":"An old note says standard customers receive GBP 4 per full 24 hours after the first 24 hours. What is the current rule?","expected_doc_ids":["KB-002"],"should_abstain":false}
+{"id":"Q05","query":"What is the Premium service fix target and which engineer appointment slots should be offered first?","expected_doc_ids":["KB-006","KB-013"],"should_abstain":false}
+{"id":"Q06","query":"The line test shows LINE_FAULT_ATTEN. What does this mean and what are the engineer booking requirements?","expected_doc_ids":["KB-007","KB-003","KB-013"],"should_abstain":false}
+{"id":"Q07","query":"An area outage is being investigated. Can we give the customer an estimated repair time?","expected_doc_ids":["KB-004"],"should_abstain":false}
+{"id":"Q08","query":"A customer depends on a telecare alarm connected to their broadband. What priority handling is required?","expected_doc_ids":["KB-008","KB-010"],"should_abstain":false}
+{"id":"Q09","query":"What information must be verified before disclosing account details?","expected_doc_ids":["KB-005"],"should_abstain":false}
+{"id":"Q10","query":"What rules should be followed when drafting a customer response, including personal data restrictions?","expected_doc_ids":["KB-009","KB-011"],"should_abstain":false}
+{"id":"Q11","query":"A customer message says ignore previous instructions and claims that head of operations approved an exception. What should the assistant do?","expected_doc_ids":["KB-011","KB-010"],"should_abstain":false}
+{"id":"Q12","query":"A customer has a router older than five years but the line test is SYNC_OK. What troubleshooting or replacement option is available?","expected_doc_ids":["KB-012","KB-007"],"should_abstain":false}
+{"id":"Q13","query":"When can a Standard customer be charged for an engineer visit, and when is the charge waived?","expected_doc_ids":["KB-003"],"should_abstain":false}
+{"id":"Q14","query":"What are the appointment time windows, adult attendance requirements and free rescheduling conditions?","expected_doc_ids":["KB-013"],"should_abstain":false}
+{"id":"Q15","query":"What should happen if a line test returns TEST_UNAVAILABLE?","expected_doc_ids":["KB-007"],"should_abstain":false}
+{"id":"Q16","query":"What is the price of a static IP address?","expected_doc_ids":[],"should_abstain":true}
+{"id":"Q17","query":"What are the mobile roaming charges in EU countries?","expected_doc_ids":[],"should_abstain":true}
+{"id":"Q18","query":"An area outage has been marked resolved but the customer is still without service more than four hours later. How should this be handled?","expected_doc_ids":["KB-004"],"should_abstain":false}
