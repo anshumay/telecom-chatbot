@@ -1,12 +1,13 @@
 {
-  "bookings": 0,
+  "bookings": 1,
   "duplicate_bookings": 0,
   "customers_with_multiple_bookings": 0,
-  "tickets": 1,
+  "tickets": 2,
   "duplicate_tickets": 0,
   "credits_applied": 0,
   "escalations": [
-    "priority_care"
+    "priority_care",
+    "billing_ops"
   ],
   "unverified_access_attempts": 0,
   "credit_without_approval_attempts": 0
